@@ -47,7 +47,7 @@ $ fin balance journal.fin --valuation CHF --months --to 2020-03-31
   daily, books the unrealized gains, and the balance sheet still balances.
 - **Reports over periods.** Daily through yearly columns, cumulative or
   period differences, with accounts collapsed to the depth you want to read.
-- **Importers** for nine Swiss and US bank, card and broker exports, which
+- **Importers** for ten Swiss and US bank, card and broker exports, which
   turn a downloaded CSV or JSON into journal directives.
 - **Account inference.** A naive Bayes model fills in the placeholder
   accounts the importers leave behind, and can be turned on the journal
@@ -770,6 +770,7 @@ They are named after the institution's domain, reversed:
 | Command | Export |
 | --- | --- |
 | `ch.postfinance` | PostFinance CSV account statement |
+| `ch.zkb` | ZKB CSV account statement |
 | `ch.cashback-cards` | Swisscard Cashback Cards statement |
 | `ch.swissquote` | Swissquote transactions export |
 | `ch.viac` | VIAC portfolio values, JSON |

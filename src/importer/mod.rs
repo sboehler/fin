@@ -10,6 +10,7 @@ pub mod schwab;
 pub mod swissquote;
 pub mod truewealth;
 pub mod viac;
+pub mod zkb;
 
 #[derive(Subcommand)]
 pub enum Commands {
@@ -63,6 +64,9 @@ pub enum Commands {
         about = "Import Swissquote transactions export."
     )]
     Swissquote(swissquote::Command),
+
+    #[command(name = "ch.zkb", about = "Import ZKB CSV account statement.")]
+    Zkb(zkb::Command),
 }
 
 impl Commands {
@@ -77,6 +81,7 @@ impl Commands {
             Commands::TrueWealth(command) => command.run(w),
             Commands::CashbackCards(command) => command.run(w),
             Commands::Swissquote(command) => command.run(w),
+            Commands::Zkb(command) => command.run(w),
         }
     }
 }

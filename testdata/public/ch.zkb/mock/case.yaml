@@ -1,0 +1,1 @@
+args: [ch.zkb, --account, Assets:ZKB:Checking, statement.csv]

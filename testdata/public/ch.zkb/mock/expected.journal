@@ -1,0 +1,43 @@
+2026-11-05
+  Gutschrift Auftraggeber: Anna Muster, Seestrasse 5, 8002 Zürich, CH / Einlage
+Assets:ZKB:Checking
+<- Expenses:TBD            450.00 CHF
+
+2026-11-05
+  Gutschrift TWINT: BEISPIEL, MAX +41790000001
+Assets:ZKB:Checking
+<- Expenses:TBD             50.00 CHF
+
+2026-11-12
+  Belastung eBill: Kreditkarten GmbH, Postfach 100, 8810 Horgen, CH
+Assets:ZKB:Checking
+-> Expenses:TBD            361.50 CHF
+
+2026-11-18
+  Bahn AG, Bahnhofplatz 1, 3000 Bern, CH
+Assets:ZKB:Checking
+-> Expenses:TBD            255.00 CHF
+
+2026-11-18
+  Buchhandlung Beispiel GmbH, Marktplatz 5, 4001 Basel, CH / Rechnung 10042 vom
+  17.11.2026
+Assets:ZKB:Checking
+-> Expenses:TBD             20.85 CHF
+
+2026-11-20
+  Belastung TWINT: CAFE SONNE ZURICH
+Assets:ZKB:Checking
+-> Expenses:TBD             18.50 CHF
+
+2026-11-25
+  Gutschrift Salär: MUSTER AG, BAHNHOFSTRASSE 10, 8001 ZUERICH / LOHN 202611
+Assets:ZKB:Checking
+<- Expenses:TBD           6500.00 CHF
+
+2026-11-26
+  Belastung Mobile Banking: Praxis Beispiel AG, Hauptstrasse 12, 8000 Zürich, CH
+Assets:ZKB:Checking
+-> Expenses:TBD            180.00 CHF
+
+2026-11-26 balance
+Assets:ZKB:Checking       6164.15 CHF
